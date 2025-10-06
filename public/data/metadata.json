@@ -1,0 +1,16 @@
+[
+  {
+    "id": "tshirt-basic",
+    "name": "Basic T-Shirt",
+    "thumbnail": "/assets/clothes/tshirt-thumb.png",
+    "model": "/assets/clothes/tshirt.glb",
+    "tags": ["tshirt", "top", "casual"]
+  },
+  {
+    "id": "jeans-classic",
+    "name": "Classic Jeans",
+    "thumbnail": "/assets/clothes/jeans-thumb.png",
+    "model": "/assets/clothes/jeans.glb",
+    "tags": ["jeans", "bottom", "casual"]
+  }
+]
